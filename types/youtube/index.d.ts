@@ -998,22 +998,22 @@ declare namespace YT {
          * Adds an event listener for the specified event.
          *
          * @param eventName   Name of the event.
-         * @param listener   Handler for the event.
+         * @param listener   A string that specifies the function that will execute when the specified event fires.
          */
         addEventListener<EventName extends keyof Events>(
             eventName: EventName,
-            listener: NonNullable<Events[EventName]>,
+            listener: string,
         ): void;
 
         /**
          * Remove an event listener for the specified event.
          *
          * @param eventName   Name of the event.
-         * @param listener   Handler for the event.
+         * @param listener   A string that identifies the function that will no longer execute when the specified event fires.
          */
         removeEventListener<EventName extends keyof Events>(
             eventName: EventName,
-            listener: NonNullable<Events[EventName]>,
+            listener: string,
         ): void;
 
         /**
